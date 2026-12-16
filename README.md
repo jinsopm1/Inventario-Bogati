@@ -2,8 +2,12 @@
 
 Aplicación web progresiva para el control de inventario de helados, quesos y cremas.
 
+## Fuente del proyecto
+
+Sube el archivo `bogati-source.zip` a la raíz de este repositorio. El archivo contiene la carpeta `bogati-inventario/` con `index.html`, `app.js`, `styles.css`, `manifest.json`, `sw.js` e `icon.svg`.
+
 ## Publicación en Netlify
 
-El código fuente original se conserva en `bogati-source.zip`. La configuración `netlify.toml` extrae el proyecto y publica la carpeta de la aplicación.
+`netlify.toml` descomprime el archivo y publica `bogati-inventario/`.
 
-Los datos de inventario de esta versión se guardan en el almacenamiento local del navegador/dispositivo. No borres los datos del navegador sin descargar antes un respaldo desde la aplicación.
+**Importante:** esta versión guarda los datos en el almacenamiento local del navegador/dispositivo. Descarga un respaldo desde la aplicación antes de borrar datos del navegador o cambiar de dispositivo.
