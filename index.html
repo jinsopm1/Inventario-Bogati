@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#173f32"><meta name="description" content="Control de inventario diario de Bogati"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css"><title>BOGATI INVENTARIO</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#173f32"><meta name="description" content="Control de inventario diario de Bogati"><link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=5"><title>BOGATI INVENTARIO</title>
 </head>
 <body>
 <header class="topbar"><div class="brandmark">B</div><div><div class="eyebrow">CONTROL DIARIO</div><h1>BOGATI <span>INVENTARIO</span></h1></div><button id="installBtn" class="icon-btn" hidden aria-label="Instalar aplicación">⇩</button></header>
@@ -15,5 +15,5 @@
 <section class="actions"><div class="save-copy"><div class="save-icon">✓</div><div><strong>Guardar inventario</strong><p>Registra el conteo y conserva el historial en este dispositivo.</p></div></div><div class="save-controls"><button id="undoBtn" class="small-btn" type="button">↶ Deshacer</button><button id="saveBtn" class="primary-btn">Guardar conteo <span>→</span></button></div><p id="editNotice" class="edit-notice" hidden>Estás editando un registro del historial. <button id="cancelEdit" type="button">Cancelar edición</button></p><div class="secondary-actions"><button id="historyBtn" class="text-btn">Historial</button><button id="backupBtn" class="text-btn">Respaldo de datos</button><label class="text-btn import-label">Restaurar respaldo<input type="file" id="restoreFile" accept="application/json" hidden></label></div></section>
 <section id="historySection" class="panel history" hidden><div class="section-head"><div><p class="eyebrow">REGISTROS GUARDADOS</p><h2>Historial</h2></div><button class="text-btn" id="closeHistory">Cerrar</button></div><div id="historyList"></div></section>
 <footer>BOGATI INVENTARIO <span>•</span> Los datos se guardan localmente en este dispositivo.</footer>
-</main><div id="toast" role="status" aria-live="polite"></div><script src="app.js"></script>
+</main><div id="toast" role="status" aria-live="polite"></div><script src="app.js?v=5"></script>
 </body></html>
