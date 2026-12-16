@@ -1,3 +1,3 @@
 [build]
-  command = "base64 -d bogati-source.zip.b64 > bogati-source.zip && unzip -o bogati-source.zip -d ."
+  command = "unzip -o bogati-source.zip -d ."
   publish = "bogati-inventario"
