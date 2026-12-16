@@ -1,3 +1,2 @@
 [build]
-  command = "unzip -o bogati-source.zip -d ."
-  publish = "bogati-inventario"
+  publish = "."
